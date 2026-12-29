@@ -4,25 +4,29 @@ Contributors: automattic, woocommerce, SomewhereWarm
 Tags: woocommerce, recommendations, conversion, up-sells, cross-sells
 Requires PHP: 7.4
 Requires at least: 6.2
-Tested up to: 6.6
-Stable tag: 2.0.4
+Tested up to: 7.2
+Stable tag: 2.1.0
 WC requires at least: 8.2
-WC tested up to: 9.1
+WC tested up to: 11.4
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Feature plugin for the official [Product Recommendations](https://woocommerce.com/products/product-recommendations/) extension that allows you to use shortcodes to recommend products in custom WooCommerce store pages and locations.
+Now built into Product Recommendations 4.10.0. This listing closes in February 2027.
 
 
 == Description ==
 
+**Custom locations are now built into Product Recommendations 4.10.0.** With that version or newer, you no longer need this plugin. Keep this plugin active until you run that version or newer and have checked that the feature works. Then deactivate and delete it. Your locations and shortcodes keep working. Nothing is removed automatically.
+
+If you already removed this plugin, update Product Recommendations and turn on **Custom locations** under WooCommerce > Settings > Recommendations. Your saved locations are still there.
+
+If this plugin works with your current version of Product Recommendations, you can keep using both. The plugin gets no new features, and only fixes for serious security problems until this listing closes.
+
+**This listing closes in February 2027.** After that, the plugin gets no updates and is no longer offered in the WordPress.org plugin directory. It keeps working on stores that have it, with their current version of Product Recommendations.
+
 Custom Locations is a free feature plugin that brings custom locations and shortcode support to the official [Product Recommendations](https://woocommerce.com/products/product-recommendations/) extension.
 
 Want to contribute? Please submit issue reports and pull requests on [GitHub](https://github.com/woocommerce/woocommerce-product-recommendations-custom-locations).
-
-**Important**: This plugin is a free add-on for the official [WooCommerce Product Recommendations](https://woocommerce.com/products/product-recommendations/) extension. It has been created to validate and refine a feature that may be rolled into the extension in the future.
-
-**Important**: The code in this plugin is provided “as is”. Support via the WordPress.org forum is provided on a **voluntary** basis only. If you have an active subscription for Product Recommendations, please be aware that WooCommerce Support may not be able to assist you with this experimental plugin.
 
 
 == Documentation ==
@@ -32,7 +36,7 @@ Product Recommendations allows store owners to create and deploy product recomme
 
 == Installation ==
 
-This plugin requires the latest version of the official [WooCommerce Product Recommendations](https://woocommerce.com/products/product-recommendations/) extension to work.
+This plugin requires the official [WooCommerce Product Recommendations](https://woocommerce.com/products/product-recommendations/) extension. You need this plugin only with Product Recommendations older than 4.10.0.
 
 
 == Screenshots ==
@@ -43,6 +47,9 @@ This plugin requires the latest version of the official [WooCommerce Product Rec
 
 
 == Changelog ==
+
+= 2.1.0 =
+* Important - Last planned release. Custom locations are now built into Product Recommendations 4.10.0.
 
 = 2.0.4 =
 * Tweak - Updated author links.
@@ -70,6 +77,12 @@ This plugin requires the latest version of the official [WooCommerce Product Rec
 
 = 1.0.1 =
 * Fix - Prevent fatal error when WooCommerce is not active.
+
+
+== Upgrade Notice ==
+
+= 2.1.0 =
+Last planned release. Custom locations are now part of Product Recommendations 4.10.0. Keep this plugin active until you run that version or newer and have checked that the feature works. Then deactivate and delete it. Your settings and data are kept.
 
 = 1.0.2 =
 * Fixed custom location labels in "Performance" page.
