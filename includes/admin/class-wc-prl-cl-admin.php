@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Loads admin scripts, includes admin classes and adds admin hooks.
  *
  * @class    WC_PRL_CL_Admin
- * @version  2.0.1
+ * @version  2.1.0
  */
 class WC_PRL_CL_Admin {
 
@@ -41,6 +41,12 @@ class WC_PRL_CL_Admin {
 	 * Admin init.
 	 */
 	public static function admin_init() {
+
+		// Product Recommendations is active, but stopped at its own WooCommerce version check.
+		if ( ! WC_PRL()->is_plugin_initialized() ) {
+			return;
+		}
+
 		self::includes();
 
 		/*---------------------------------------------------*/
@@ -191,6 +197,11 @@ class WC_PRL_CL_Admin {
 	 * Add meta-boxes.
 	 */
 	public static function init_meta_boxes( $metaboxes ) {
+
+		if ( ! WC_PRL()->is_plugin_initialized() ) {
+			return;
+		}
+
 		new WC_PRL_CL_Meta_Box_Location_Configuration();
 		new WC_PRL_CL_Meta_Box_Shortcode();
 	}
