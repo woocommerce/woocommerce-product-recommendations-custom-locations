@@ -50,6 +50,7 @@ This plugin requires the official [WooCommerce Product Recommendations](https://
 
 = 2.1.0 =
 * Important - Last planned release. Custom locations are now built into Product Recommendations 4.10.0.
+* Fix - Fixed a fatal error when Product Recommendations is active, but does not support the installed version of WooCommerce.
 
 = 2.0.4 =
 * Tweak - Updated author links.
